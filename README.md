@@ -164,10 +164,12 @@ Sites change their pages from time to time, which can break the Translate and Dr
 
 Report problems or suggest ideas on [GitHub Issues](https://github.com/n2ns/chrome-slopster/issues). Please never include your API keys in a report.
 
-Slopster is made by [N2NS Lab](https://n2ns.com).
-
 Developers: see [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
 
 ## License
 
 Licensed under the [Apache License, Version 2.0](LICENSE).
+
+---
+
+Built by [N2NS Lab](https://n2ns.com).
