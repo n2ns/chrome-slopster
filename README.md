@@ -1,14 +1,21 @@
 # Slopster
 
-Slopster is a Chrome extension that helps you read and join conversations on **Reddit**, **X**, and **Facebook**, even in languages you do not speak.
+Translate posts and comments on Reddit, X and Facebook, then draft replies in Chrome’s side panel. You review the text and decide what to publish. Slopster supports the desktop sites.
 
-[![Chrome Web Store version](https://img.shields.io/chrome-web-store/v/mmgmeicjkmabnhjedpinlnpddagpoend?label=chrome%20web%20store)](https://chromewebstore.google.com/detail/slopster/mmgmeicjkmabnhjedpinlnpddagpoend)
-[![Chrome Web Store users](https://img.shields.io/chrome-web-store/users/mmgmeicjkmabnhjedpinlnpddagpoend)](https://chromewebstore.google.com/detail/slopster/mmgmeicjkmabnhjedpinlnpddagpoend)
-[![CI](https://img.shields.io/github/actions/workflow/status/n2ns/chrome-slopster/ci.yml?branch=main&label=CI)](https://github.com/n2ns/chrome-slopster/actions/workflows/ci.yml)
-[![license](https://img.shields.io/github/license/n2ns/chrome-slopster)](https://github.com/n2ns/chrome-slopster/blob/main/LICENSE)
+[![Chrome Web Store](https://img.shields.io/chrome-web-store/v/mmgmeicjkmabnhjedpinlnpddagpoend?style=flat&label=Chrome%20Web%20Store&color=007ec6)](https://chromewebstore.google.com/detail/slopster/mmgmeicjkmabnhjedpinlnpddagpoend)
+[![Users](https://img.shields.io/chrome-web-store/users/mmgmeicjkmabnhjedpinlnpddagpoend?style=flat&label=Users&color=2ea44f)](https://chromewebstore.google.com/detail/slopster/mmgmeicjkmabnhjedpinlnpddagpoend)
+[![CI](https://img.shields.io/github/actions/workflow/status/n2ns/chrome-slopster/ci.yml?branch=main&style=flat&label=CI)](https://github.com/n2ns/chrome-slopster/actions/workflows/ci.yml)
+[![License](https://img.shields.io/github/license/n2ns/chrome-slopster?style=flat&label=License&color=64748b)](https://github.com/n2ns/chrome-slopster/blob/main/LICENSE)
+[![Stars](https://img.shields.io/github/stars/n2ns/chrome-slopster?style=flat&label=Stars&color=e3b341&logo=github)](#-star-history)
+
+[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/slopster/mmgmeicjkmabnhjedpinlnpddagpoend) · [Manual installation](#install-manually-download-from-github) · [Privacy](#privacy)
+
+![Slopster side panel with a draft reply and its translation](store-assets/screenshot-02-reply.png)
+
+## Features
 
 - **Translate** posts and comments right on the page, with one click or automatically as you scroll.
-- **Draft replies** to a post or a comment in the voice of a persona you set up, using the AI engine you choose (OpenAI, DeepSeek, Gemini, or Claude). Each draft comes with a copy in your own language, so you know exactly what it says.
+- **Draft replies** to a post or a comment in the voice of a persona you set up, using the AI engine you choose (OpenAI, DeepSeek, Gemini, or Claude). Each draft comes with a copy in your own language, so you can review it before sending.
 - **Draft new posts** for a subreddit, your X timeline, or a Facebook group or page.
 - **Fill** a draft you have reviewed into the site's reply box or new-post form with one click.
 - Optionally **hide ads** on each site.
@@ -17,53 +24,19 @@ Slopster is a Chrome extension that helps you read and join conversations on **R
 
 ## Getting started
 
-1. Install Slopster from the [Chrome Web Store](https://chromewebstore.google.com/detail/slopster/mmgmeicjkmabnhjedpinlnpddagpoend), or download it from GitHub and install it by hand (see [Install manually](#install-manually-download-from-github) below; the first release is on its way).
-2. Pin it: click the puzzle-piece icon in Chrome's toolbar, then the pin next to Slopster.
-3. Click the Slopster icon to open the side panel.
-4. To draft replies and posts, open **AI settings** in the side panel, choose an AI engine, and paste your API key for it. You get the key from that company's website.
-
-Translation works right away without any key, using the free Google Translate.
-
-## Install manually (download from GitHub)
-
-Use this if you cannot use the Chrome Web Store, or want a specific version. A manually installed copy works the same, but it does not update itself.
-
-**Install**
-
-1. Open the [Releases page](https://github.com/n2ns/chrome-slopster/releases) and, under **Assets** of the latest release, download `chrome-slopster-<version>-chrome.zip`.
-2. Unzip it into a folder you will keep, for example `Documents\Slopster` on Windows or `~/Slopster` on macOS and Linux. Chrome loads the extension from this folder every time it starts, so do not delete, move, or rename it.
-3. In Chrome, open `chrome://extensions` (type it into the address bar).
-4. Turn on **Developer mode** with the switch in the top-right corner.
-5. Click **Load unpacked** and select the unzipped folder: the one that directly contains `manifest.json`.
-6. Pin it: click the puzzle-piece icon in Chrome's toolbar, then the pin next to Slopster.
-
-**Update**
-
-1. Download the newer `chrome-slopster-<version>-chrome.zip` from the Releases page.
-2. Replace the files in your existing folder with the new ones. Make sure they end up in that same folder, not in a new one next to it:
-   - Windows: right-click the zip, choose **Extract All…**, and set the destination to your existing folder. Confirm replacing the files.
-   - macOS: double-clicking the zip creates a new folder next to it. Open that folder, select all its files, and drag them into your existing folder, choosing **Replace**.
-   - Linux: `unzip -o chrome-slopster-<version>-chrome.zip -d <your folder>`.
-3. On `chrome://extensions`, click the reload arrow on the Slopster card.
-
-Keep using the same folder: Chrome ties a manually installed extension, and the settings it saved (including your API keys), to the folder it was loaded from. Loading it from a different folder installs a separate copy that starts with empty settings.
-
-**Remove**
-
-On `chrome://extensions`, click **Remove** on the Slopster card. You can then delete the folder.
-
-**Good to know**
-
-- Install either the Chrome Web Store version or a manual copy, not both, or you will see two Slopster icons.
-- Chrome may remind you that extensions are running in developer mode. That is expected for manually installed extensions.
+1. Install Slopster and pin it in Chrome’s Extensions menu.
+2. Open a post on Reddit, X or Facebook. Click **Translate** under the post to see the translation below it. Google Translate is the default and needs no API key.
+3. For [drafting replies](#draft-a-reply), open Slopster from the toolbar. Under **AI settings**, choose an AI engine and enter its API key.
 
 ## How to use
 
 ### Translate
 
-Every post and comment on Reddit, X, and Facebook gets a small **Translate** button. Click it to show the translation below the original; click again to hide or show it. To have posts translated automatically as they scroll into view, turn on **Translate posts automatically** in **Settings**.
+Look for the **Translate** button below a post or comment. Click it to show the translation below the original; click again to hide or show it. To have posts translated automatically as they scroll into view, turn on **Translate posts automatically** in **Settings**.
 
 You can also paste any text into the translation box in the side panel.
+
+![Slopster shows a translation directly below a post on a sample forum page](store-assets/screenshot-01-translate.png)
 
 ### Draft a reply
 
@@ -84,7 +57,42 @@ You can also paste any text into the translation box in the side panel.
 2. Click **Fill reply box** (or **Fill post form**) in the side panel.
 3. Read the text once more on the page, then send or publish it yourself.
 
-On X, the side panel counts characters and warns you when a reply or post goes over X's 280-character limit.
+For X, Slopster shows a warning when a draft exceeds 280 characters.
+
+⭐ If Slopster helps you join a conversation in another language, [star Slopster on GitHub](https://github.com/n2ns/chrome-slopster).
+
+## Install manually (download from GitHub)
+
+Use this if you cannot use the Chrome Web Store, or want a specific version. A manually installed copy works the same, but it does not update itself.
+
+**Install**
+
+1. Open the [Releases page](https://github.com/n2ns/chrome-slopster/releases) and, under **Assets** of the latest release, download `chrome-slopster-<version>-chrome.zip`.
+2. Unzip it into a folder you will keep, for example `Documents\Slopster` on Windows or `~/Slopster` on macOS and Linux. Chrome loads the extension from this folder every time it starts, so do not delete, move, or rename it.
+3. In Chrome, open `chrome://extensions` (type it into the address bar).
+4. Turn on **Developer mode** with the switch in the top-right corner.
+5. Click **Load unpacked** and select the unzipped folder: the one that directly contains `manifest.json`.
+6. Pin it: click the puzzle-piece icon in Chrome's toolbar, then the pin next to Slopster.
+
+**Update**
+
+1. Download the newer `chrome-slopster-<version>-chrome.zip` from the Releases page.
+2. Replace the files in your existing folder with the new ones. Make sure they end up in that same folder, not in a new one next to it:
+   - Windows: right-click the zip, choose **Extract All…**, and set the destination to your existing folder. Confirm replacing the files.
+   - macOS: double-clicking the zip creates a new folder next to it. Open that folder, select all its files, and drag them into your existing folder, choosing **Replace**.
+   - Linux: run `unzip -o chrome-slopster-0.2.3-chrome.zip -d "$HOME/slopster"` with the downloaded filename and your existing extension directory.
+3. On `chrome://extensions`, click the reload arrow on the Slopster card.
+
+Keep using the same folder: Chrome ties a manually installed extension, and the settings it saved (including your API keys), to the folder it was loaded from. Loading it from a different folder installs a separate copy that starts with empty settings.
+
+**Remove**
+
+On `chrome://extensions`, click **Remove** on the Slopster card. You can then delete the folder.
+
+**Good to know**
+
+- Install either the Chrome Web Store version or a manual copy, not both, or you will see two Slopster icons.
+- Chrome may remind you that extensions are running in developer mode. That is expected for manually installed extensions.
 
 ## The side panel
 
@@ -98,7 +106,7 @@ The open view is highlighted. Click its button again, or the Slopster title, to 
 
 ## Settings
 
-**Personas.** A persona describes who you are and how you write: name, identity and background, tone, reply language, banned words, custom rules, and an option to avoid an AI-sounding tone. Drafts never invent experiences beyond what the persona says. You can create several and set one as active. The built-in default persona can be edited but not deleted.
+**Personas.** A persona describes who you are and how you write: name, identity and background, tone, reply language, banned words, custom rules, and an option to avoid an AI-sounding tone. Slopster asks the AI to avoid inventing personal experiences. Check every draft for inaccurate claims before posting. You can create several and set one as active. The built-in default persona can be edited but not deleted.
 
 **AI settings.**
 
@@ -165,6 +173,19 @@ Sites change their pages from time to time, which can break the Translate and Dr
 Report problems or suggest ideas on [GitHub Issues](https://github.com/n2ns/chrome-slopster/issues). Please never include your API keys in a report.
 
 Developers: see [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
+
+## More from N2NS Lab
+
+- [WideMark](https://github.com/n2ns/chrome-widemark) — Search and organize bookmarks in a Chrome side panel.
+
+## ⭐ Star History
+
+<a href="https://www.star-history.com/#n2ns/chrome-slopster&amp;Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=n2ns/chrome-slopster&amp;type=Date&amp;theme=dark">
+    <img src="https://api.star-history.com/svg?repos=n2ns/chrome-slopster&amp;type=Date" alt="Slopster Star History" width="100%">
+  </picture>
+</a>
 
 ## License
 
